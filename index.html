@@ -85,7 +85,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.08 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12 1.21.37 2.39.74 3.52a2 2 0 0 1-.45 2.11L8.91 11.09a16 16 0 0 0 6 6l1.74-1.42a2 2 0 0 1 2.11-.45c1.13.37 2.31.62 3.52.74A2 2 0 0 1 22 16.92z"></path>
               </svg>
-              <span class="ml-3 text-sm font-semibold">Order by phone call</span>
+              <span class="ml-3 text-sm font-semibold">Fast Reserve by Phone Call</span>
             </button>
           </div>
         </div>
@@ -112,39 +112,176 @@
   </section>
 
   <!-- Section 3: Add‑On Services (scrollable) -->
-  <section class="py-16 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-6">
-      <h3 class="text-3xl font-semibold mb-6">Enhance Your Package</h3>
-      <div class="flex space-x-6 overflow-x-auto pb-4">
-
-        <!-- Service card template repeated -->
-        <div class="min-w-[220px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold mb-2">Airport Transfer</h4>
-          <button class="w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-semibold mb-6">Enhance Your Package</h3>
+    <div class="flex space-x-6 overflow-x-auto pb-4 no-scrollbar">
+      
+      <!-- Card 1: VIP Transfer -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_8.jpg" 
+            class="w-full h-full object-cover"
+            alt="VIP luxury car" 
+          />
         </div>
-
-        <div class="min-w-[220px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1500048993959-d6a77c7e3e2f" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold mb-2">VIP Taxi</h4>
-          <button class="w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[220px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold mb-2">Business Dining</h4>
-          <button class="w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[220px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1505692794400-0bdb9d2f02d7" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold mb-2">Meeting Room Rental</h4>
-          <button class="w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
+        <h4 class="text-sm font-semibold text-center mt-auto">VIP Transfer</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
       </div>
+
+      <!-- Card 2: Exclusive Meeting Rooms -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_10.jpg" 
+            class="w-full h-full object-cover"
+            alt="Modern meeting room" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Exclusive Meeting Rooms</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 3: Business Dinner Arrangements -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_12.jpg" 
+            class="w-full h-full object-cover"
+            alt="Elegant restaurant setting" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Business Dinner Arrangements</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 4: Express Laundry and Ironing -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_13.jpg" 
+            class="w-full h-full object-cover"
+            alt="Ironing board and laundry" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Express Laundry and Ironing</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 5: Translation/Local Assistant -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_1.jpg" 
+            class="w-full h-full object-cover"
+            alt="Person with laptop/assistant" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Translation/Local Assistant</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 6: Social Event Recommendations -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_2.jpg" 
+            class="w-full h-full object-cover"
+            alt="Social gathering/event" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Social Event Recommendations</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 7: Fragment Time Inspiration Package -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_9.jpg" 
+            class="w-full h-full object-cover"
+            alt="Inspirational travel moment" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Fragment Time Inspiration Package</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 8: Customized Dietary Preferences -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_4.jpg" 
+            class="w-full h-full object-cover"
+            alt="Custom meal/food" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Customized Dietary Preferences</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 9: Health and Wellness Facilities -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_3.jpg" 
+            class="w-full h-full object-cover"
+            alt="Gym or spa facilities" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Health and Wellness Facilities</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 10: Family-Friendly Activities -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_7.jpg" 
+            class="w-full h-full object-cover"
+            alt="Family travel activity" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Family-Friendly Activities</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
+      <!-- Card 11: Private Tours/Exclusive Experiences -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pic_11.jpg" 
+            class="w-full h-full object-cover"
+            alt="Exclusive tour experience" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">No Queues Services</h4>
+        <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Trip</button>
+      </div>
+
     </div>
-  </section>
+  </div>
+</section>
+
+<style>
+/* Hide scrollbar for cleaner look */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari and Opera */
+}
+
+/* Optional: Add subtle scroll hint on hover */
+.overflow-x-auto:hover {
+  cursor: grab;
+}
+.overflow-x-auto:active {
+  cursor: grabbing;
+}
+</style>
 
   <!-- Section 4: Why Choose Us -->
   <section class="py-20 bg-white">
@@ -162,76 +299,123 @@
   </section>
 
   <!-- Section 5: Hotels Inventory -->
-  <section class="py-16 bg-gray-50">
-    <div class="max-w-7xl mx-auto px-6">
-      <h3 class="text-3xl font-semibold mb-6">Business‑Friendly Hotels in Rome</h3>
-
-      <div class="flex space-x-6 overflow-x-auto pb-4">
-
-        <!-- Example hotel card repeated -->
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Hotel Quirinale</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-semibold mb-6">Business-Friendly Hotels We Recommend</h3>
+    <div class="flex space-x-6 overflow-x-auto pb-4 no-scrollbar">
+      
+      <!-- Card 1: VIP Transfer -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/regis_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="VIP luxury car" 
+          />
         </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">NH Collection Roma</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb2100d" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Le Meridien Visconti</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1551776235-dde6d4829808" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Rome Business Hotel</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Grand Roma Executive</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Hotel Splendide</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1505691723518-36a3d0f3f7b8" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Central Business Inn</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Hotel Imperial Roma</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1505692794400-0bdb9d2f02d7" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Executive Palace Hotel</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
-        <div class="min-w-[250px] bg-white rounded-xl shadow p-4">
-          <img src="https://images.unsplash.com/photo-1505691723518-36a3d0f3f7b8" class="rounded-xl mb-3" />
-          <h4 class="text-lg font-bold">Via Veneto Suites</h4>
-          <button class="mt-2 w-full bg-red-600 text-white py-2 rounded-lg">Add to Cart</button>
-        </div>
-
+        <h4 class="text-sm font-semibold text-center mt-auto">The St. Regis Rome</h4>
       </div>
+
+      <!-- Card 2: Exclusive Meeting Rooms -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/delaville_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="Modern meeting room" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Hotel de la Ville</h4>
+      </div>
+
+      <!-- Card 3: Business Dinner Arrangements -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/cavalieri_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="Elegant restaurant setting" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Rome Cavalieri</h4>
+      </div>
+
+      <!-- Card 4: Express Laundry and Ironing -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/Eden_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="Ironing board and laundry" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Hotel Eden</h4>
+      </div>
+
+      <!-- Card 5: Translation/Local Assistant -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/manfredi_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="Person with laptop/assistant" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Palazzo Manfredi </h4>
+      </div>
+
+      <!-- Card 6: Social Event Recommendations -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/singer_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="Social gathering/event" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Singer Palace Hotel</h4>
+      </div>
+
+      <!-- Card 7: Fragment Time Inspiration Package -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/pardodel_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="Inspirational travel moment" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Parco dei Principi Grand Hotel</h4>
+      </div>
+
+      <!-- Card 8: Customized Dietary Preferences -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/flora_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="Custom meal/food" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Rome Marriott Grand Hotel Flora</h4>
+      </div>
+
+      <!-- Card 9: Health and Wellness Facilities -->
+      <div class="w-[300px] h-[260px] bg-white rounded-xl shadow p-4 flex-shrink-0 flex flex-col">
+        <div class="w-full h-[160px] flex items-center justify-center overflow-hidden rounded-xl mb-3">
+          <img 
+            src="./images/hilton_hotel.jpg" 
+            class="w-full h-full object-cover"
+            alt="Gym or spa facilities" 
+          />
+        </div>
+        <h4 class="text-sm font-semibold text-center mt-auto">Aleph Rome Hotel, Curio Collection by Hilton</h4>
+      </div>
+
+
     </div>
-  </section>
+  </div>
+</section>
 
   <!-- Section 6: Testimonials / Reviews -->
   <section class="py-16 bg-white">
@@ -241,9 +425,9 @@
 
         <div class="bg-gray-50 p-6 rounded-xl shadow">
           <div class="flex items-center space-x-4 mb-4">
-            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" class="w-14 h-14 rounded-full object-cover" />
+            <img src="./images/p_1.jpg" class="w-14 h-14 rounded-full object-cover" />
             <div class="text-left">
-              <div class="font-semibold">Marco R.</div>
+              <div class="font-semibold">Mia Y. Wang</div>
               <div class="text-sm text-gray-500">Marketing Director</div>
             </div>
           </div>
@@ -253,10 +437,10 @@
 
         <div class="bg-gray-50 p-6 rounded-xl shadow">
           <div class="flex items-center space-x-4 mb-4">
-            <img src="https://images.unsplash.com/photo-1545996124-1b4a7d9f3b3b" class="w-14 h-14 rounded-full object-cover" />
+            <img src="./images/p_3.jpg" class="w-14 h-14 rounded-full object-cover" />
             <div class="text-left">
-              <div class="font-semibold">Sara B.</div>
-              <div class="text-sm text-gray-500">Consultant</div>
+              <div class="font-semibold">Elon Mask</div>
+              <div class="text-sm text-gray-500">Chief Executive</div>
             </div>
           </div>
           <p class="text-gray-700 mb-4">"Loved the Persian dining suggestions — felt like home while working abroad."</p>
@@ -265,9 +449,9 @@
 
         <div class="bg-gray-50 p-6 rounded-xl shadow">
           <div class="flex items-center space-x-4 mb-4">
-            <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c" class="w-14 h-14 rounded-full object-cover" />
+            <img src="./images/p_2.jpg" class="w-14 h-14 rounded-full object-cover" />
             <div class="text-left">
-              <div class="font-semibold">Luca P.</div>
+              <div class="font-semibold">Peter Parker</div>
               <div class="text-sm text-gray-500">Project Manager</div>
             </div>
           </div>
@@ -285,7 +469,7 @@
 
       <div>
         <h4 class="text-lg font-bold mb-3">Looking.it</h4>
-        <p class="text-sm text-gray-300">Personalized business travel to Rome — tailored by personality.</p>
+        <p class="text-sm text-gray-300">Personalized business travel to Rome - Business, but Tasty.</p>
       </div>
 
       <div>
@@ -294,28 +478,47 @@
           <li>Hotels</li>
           <li>Food & Dining</li>
           <li>Activities</li>
-          <li>Premium Packages</li>
+          <li>FAQ and Support</li>
         </ul>
       </div>
 
       <div>
         <h5 class="font-semibold mb-2">Contact & Social</h5>
         <p class="text-sm text-gray-300 mb-2">Email: support@looking.it</p>
-        <p class="text-sm text-gray-300 mb-4">Phone: +39 06 1234 5678</p>
-        <div class="flex items-center space-x-3">
-          <!-- social icons (simple stroke) -->
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="text-gray-300">
-            <rect x="2" y="2" width="20" height="20" rx="4"></rect>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-            <line x1="17.5" y1="6.5" x2="17.5" y2="6.5"></line>
-          </svg>
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="text-gray-300">
-            <path d="M22 4.01s-1.17.52-3.33 1.06c-2.15.53-3.75 1.07-5.04 1.6C11.65 7.05 10.04 7.5 8 7.5c-2.89 0-4.6-1.3-4.6-1.3S2 6.9 2 9.24v2.51c0 2.34 1.4 3.57 3.25 3.57 1.07 0 1.86-.58 2.67-1.18.8-.6 1.61-1.21 2.79-1.21 1.05 0 1.72.58 2.93 1.21 1.21.63 2.64 1.52 4.92 1.52 1.07 0 3.13-.23 3.13-3.12V6.01z"></path>
-          </svg>
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="text-gray-300">
-            <path d="M22 2H2v20l4-4h16z"></path>
-          </svg>
-        </div>
+        <p class="text-sm text-gray-300 mb-4">Phone: +39 00 1234 5678</p>
+        <div class="flex items-center space-x-4">
+  <!-- Instagram -->
+  <a href="#" class="text-gray-400 hover:text-gray-600 transition-colors">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+      <circle cx="12" cy="12" r="5"></circle>
+      <circle cx="18" cy="6" r="1"></circle>
+    </svg>
+  </a>
+  
+  <!-- Facebook -->
+  <a href="#" class="text-gray-400 hover:text-gray-600 transition-colors">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+    </svg>
+  </a>
+  
+  <!-- LinkedIn -->
+  <a href="#" class="text-gray-400 hover:text-gray-600 transition-colors">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+      <rect x="2" y="9" width="4" height="12"></rect>
+      <circle cx="4" cy="4" r="2"></circle>
+    </svg>
+  </a>
+  
+  <!-- Twitter / X -->
+  <a href="#" class="text-gray-400 hover:text-gray-600 transition-colors">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+    </svg>
+  </a>
+</div>
       </div>
 
     </div>
